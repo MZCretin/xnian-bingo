@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bingo Card Generator</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Bingo Card Generator</h1>
+        <p>
+          Make a set of different printable bingo cards for numbers 1–75,
+          numbers 1–90, or your own words. Print one or two cards per page and
+          call the game on screen.
+        </p>
+        <a
+          href="https://xnian.app/generators/bingo/?utm_source=github&utm_medium=referral&utm_campaign=bingo"
+          >Try the live online demo</a
+        >
+      </header>
+      <section
+        class="tool"
+        data-bingo
+        data-ui='{"label":"Bingo card generator","typeLabel":"Bingo type","numbers75":"Numbers 1–75","numbers90":"Numbers 1–90","yourWords":"Your words","wordsLabel":"Words · one per line, at least 25","cardsLabel":"Cards","perPageLabel":"Per page","oneCard":"One card","twoCards":"Two cards","freeSpaceLabel":"Free space in the centre","largeNumbers":"Large numbers","makeCards":"Make cards","print":"Print or save as PDF","copyLink":"Copy link","privacyNote":"Cards are made in this browser and are all different.","enableJavaScript":"Enable JavaScript to make bingo cards.","previewLabel":"Bingo cards preview","callerLabel":"Bingo caller","callerHint":"Make cards, then draw numbers here.","drawNext":"Draw next","newGame":"New game","speakCalls":"Speak the calls","recentCalls":"Recent calls","cardCaption":"Card {n}","freeSpace":"FREE","needWords":"Add at least {n} different words, or turn off the free space.","madeWordCards":{"one":"Made {n} different word card. Print them, then use the caller below.","other":"Made {n} different word cards. Print them, then use the caller below."},"made90Cards":{"one":"Made {n} different 1–90 card. Print them, then use the caller below.","other":"Made {n} different 1–90 cards. Print them, then use the caller below."},"made75Cards":{"one":"Made {n} different 1–75 card. Print them, then use the caller below.","other":"Made {n} different 1–75 cards. Print them, then use the caller below."},"wordsInTheHat":{"one":"{n} word in the hat. Press Draw next to call one.","other":"{n} words in the hat. Press Draw next to call one."},"numbersInTheHat":"Numbers 1 to {n} are in the hat. Press Draw next to call one.","calledSoFar":{"one":"{n} of {total} called.","other":"{n} of {total} called."},"allCalled":{"one":"All {n} number is called. Press New game to start again.","other":"All {n} numbers are called. Press New game to start again."},"linkCopied":"Link copied. It carries the settings and the word list, and makes a fresh set of cards.","copyBlocked":"Copying is blocked in this browser. The link is in the address bar.","start":"Choose the type and the number of cards, then press Make cards."}'
+        aria-label="Bingo card generator"
+        data-astro-cid-d3hzrct4
+      >
+        <div class="tool-body" data-astro-cid-d3hzrct4>
+          <fieldset class="options" data-astro-cid-d3hzrct4>
+            <legend data-astro-cid-d3hzrct4>Bingo type</legend>
+            <div class="segmented" data-astro-cid-d3hzrct4>
+              <label data-astro-cid-d3hzrct4
+                ><input
+                  type="radio"
+                  name="bingo-mode"
+                  value="75"
+                  checked
+                  data-astro-cid-d3hzrct4
+                /><span data-astro-cid-d3hzrct4>Numbers 1–75</span></label
+              ><label data-astro-cid-d3hzrct4
+                ><input
+                  type="radio"
+                  name="bingo-mode"
+                  value="90"
+                  data-astro-cid-d3hzrct4
+                /><span data-astro-cid-d3hzrct4>Numbers 1–90</span></label
+              ><label data-astro-cid-d3hzrct4
+                ><input
+                  type="radio"
+                  name="bingo-mode"
+                  value="words"
+                  data-astro-cid-d3hzrct4
+                /><span data-astro-cid-d3hzrct4>Your words</span></label
+              >
+            </div>
+          </fieldset>
+          <label class="field" data-words-field hidden data-astro-cid-d3hzrct4
+            ><span data-astro-cid-d3hzrct4
+              >Words · one per line, at least 25</span
+            ><textarea
+              data-words
+              rows="5"
+              spellcheck="false"
+              placeholder="apple
+river
+tiger
+cloud
+piano
+bread
+house
+plant
+queen
+smile
+train
+water
+zebra
+lemon
+chair
+glass
+mouse
+night
+ocean
+stone
+lamp
+tower
+violet
+whale
+yarn
+kite"
+              data-astro-cid-d3hzrct4
+            ></textarea>
+          </label>
+          <div class="tool-row" data-astro-cid-d3hzrct4>
+            <label class="field" data-astro-cid-d3hzrct4
+              ><span data-astro-cid-d3hzrct4>Cards</span
+              ><input
+                type="number"
+                min="1"
+                max="60"
+                step="1"
+                value="8"
+                data-count
+                data-astro-cid-d3hzrct4 /></label
+            ><label class="field" data-astro-cid-d3hzrct4
+              ><span data-astro-cid-d3hzrct4>Per page</span
+              ><select data-per-page data-astro-cid-d3hzrct4>
+                <option value="1" data-astro-cid-d3hzrct4>One card</option>
+                <option value="2" selected data-astro-cid-d3hzrct4>
+                  Two cards
+                </option>
+              </select></label
+            ><label class="check" data-astro-cid-d3hzrct4
+              ><input
+                type="checkbox"
+                data-free
+                checked
+                data-astro-cid-d3hzrct4
+              />Free space in the centre</label
+            ><label class="check" data-astro-cid-d3hzrct4
+              ><input type="checkbox" data-large data-astro-cid-d3hzrct4 />Large
+              numbers</label
+            >
+          </div>
+          <div class="tool-row" data-astro-cid-d3hzrct4>
+            <button
+              type="button"
+              class="button"
+              data-make
+              disabled
+              data-astro-cid-d3hzrct4
+            >
+              Make cards</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-print
+              disabled
+              data-astro-cid-d3hzrct4
+            >
+              Print or save as PDF</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-link
+              disabled
+              data-astro-cid-d3hzrct4
+            >
+              Copy link
+            </button>
+          </div>
+          <p class="status" data-status role="status" data-astro-cid-d3hzrct4>
+            Cards are made in this browser and are all different.
+          </p>
+          <noscript
+            ><p class="status" data-astro-cid-d3hzrct4>
+              Enable JavaScript to make bingo cards.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section
+        class="sheet"
+        data-sheet
+        aria-label="Bingo cards preview"
+        data-astro-cid-d3hzrct4
+      ></section>
+      <section
+        class="tool"
+        data-caller
+        aria-label="Bingo caller"
+        data-astro-cid-d3hzrct4
+      >
+        <div class="stage" data-astro-cid-d3hzrct4>
+          <p
+            class="call"
+            data-call
+            aria-live="assertive"
+            data-astro-cid-d3hzrct4
+          >
+            –
+          </p>
+          <p class="stage-hint" data-call-hint data-astro-cid-d3hzrct4>
+            Make cards, then draw numbers here.
+          </p>
+        </div>
+        <div class="tool-body" data-astro-cid-d3hzrct4>
+          <div class="tool-row" data-astro-cid-d3hzrct4>
+            <button
+              type="button"
+              class="button"
+              data-next
+              disabled
+              data-astro-cid-d3hzrct4
+            >
+              Draw next</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-new
+              disabled
+              data-astro-cid-d3hzrct4
+            >
+              New game</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-voice
+              aria-pressed="false"
+              hidden
+              data-astro-cid-d3hzrct4
+            >
+              Speak the calls
+            </button>
+          </div>
+          <p
+            class="status"
+            data-call-status
+            role="status"
+            data-astro-cid-d3hzrct4
+          ></p>
+          <ol class="bb-board" data-board data-astro-cid-d3hzrct4></ol>
+          <h2 data-astro-cid-d3hzrct4>Recent calls</h2>
+          <ol class="chips bb-recent" data-recent data-astro-cid-d3hzrct4></ol>
+        </div>
+      </section>
+      <footer>
+        <a
+          href="https://xnian.app/generators/bingo/?utm_source=github&utm_medium=referral&utm_campaign=bingo"
+          >Made by XNian Studio</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
